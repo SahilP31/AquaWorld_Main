@@ -30,7 +30,7 @@ COPY server/ .
 
 # Copy the built client files from the 'client-build' stage
 # The 'build' directory contains the optimized static assets
-COPY --from=client-build /app/client/build ./client/build
+COPY --from=client-build /app/client/dist ./client/build
 
 # Install PM2 globally to manage both processes
 RUN npm install -g pm2
